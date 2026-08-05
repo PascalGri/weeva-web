@@ -11,7 +11,7 @@
 <header><div class="mark"></div><span class="brand">Weeva</span></header>
 
 <h1>Datenschutzerklärung</h1>
-<p class="date">Stand: 18. Juli 2026</p>
+<p class="date">Stand: 1. August 2026</p>
 
 <h2>Verantwortlicher</h2>
 <div class="card">
@@ -30,17 +30,21 @@ ausschließlich auf deinem Gerät. Es gibt <strong>kein Nutzerkonto</strong>,
 <strong>keine Werbung</strong> und <strong>kein Tracking</strong>.
 </p>
 <p>
-Daten verlassen dein Gerät nur in einem einzigen Fall: wenn du den
-<strong>KI-Chat („Frag Weeva")</strong> aktiv benutzt.
+Daten verlassen dein Gerät nur, wenn du selbst eine Funktion benutzt, die das
+erfordert: den <strong>KI-Chat („Frag Weeva")</strong> — seit Version 1.2 läuft
+Text dort zuerst auf deinem Gerät — oder die <strong>Wegzeit</strong>, die eine
+Adresse bei den Kartendiensten von Apple nachschlägt.
 </p>
 
 <h2>1. Daten, die dein Gerät nicht verlassen</h2>
-<p>Ohne KI-Chat findet keine Übertragung statt. Lokal gespeichert werden:</p>
+<p>Ohne die beiden oben genannten Funktionen findet keine Übertragung statt. Lokal gespeichert werden:</p>
 <ul>
   <li>Aufgaben (Name, Termine, Notizen, Teilschritte, Symbole, Prioritäten)</li>
   <li>Feste Termine (Name, Zeiten, Ort, Notizen)</li>
+  <li>Ziele und der daraus erzeugte Wochenplan</li>
   <li>Einstellungen, Statistik und Erledigt-Verlauf</li>
   <li>Ein ggf. laufender Fokus-Timer</li>
+  <li>Wann du Aufgaben erledigst — daraus leitet die App deinen Tagesrhythmus ab</li>
 </ul>
 <p>
 Diese Daten werden nur weitergegeben, wenn du sie selbst aktiv teilst
@@ -49,7 +53,15 @@ Diese Daten werden nur weitergegeben, wenn du sie selbst aktiv teilst
 
 <h2>2. KI-Chat („Frag Weeva")</h2>
 <p>
-Wenn du den KI-Chat benutzt, werden folgende Daten an meinen Server
+<strong>Seit Version 1.2 zuerst auf deinem Gerät:</strong> Auf iPhones mit Apple
+Intelligence beantwortet Weeva reine Text-Anfragen mit dem in iOS eingebauten
+Sprachmodell. In diesem Fall verlässt <strong>nichts</strong> dein Gerät — weder
+deine Nachricht noch dein Plan. Erst wenn das Gerät das nicht kann (ältere
+Modelle, Apple Intelligence aus, oder die Anfrage schlägt fehl) und immer bei
+Bild-Anfragen, läuft die Anfrage über den unten beschriebenen Weg.
+</p>
+<p>
+Wenn die Anfrage den Server erreicht, werden folgende Daten an meinen Server
 (Supabase, Region EU) und von dort an den KI-Anbieter <strong>Google Gemini</strong>
 übertragen, um deine Anfrage zu beantworten:
 </p>
@@ -117,6 +129,27 @@ Wenn du den Kalender-Import oder -Export nutzt, greift die App über die
 Systemschnittstelle auf deinen Gerätekalender zu — nur nach deiner
 ausdrücklichen Erlaubnis. Diese Kalenderdaten werden <strong>nicht</strong> an
 mich übertragen.
+</p>
+
+<h2>5a. Sprach-Braindump (Mikrofon)</h2>
+<p>
+Tippst du im Chat auf das Mikrofon, nimmt Weeva auf, was du sagst, und wandelt
+es in Text um. Die Umwandlung findet <strong>auf deinem Gerät</strong> statt
+(Spracherkennung mit aktivierter Geräte-Option); die Aufnahme wird
+<strong>nicht</strong> an mich oder an Apple übertragen und nicht gespeichert.
+Der erkannte Text landet im Eingabefeld — was damit passiert, entscheidest du.
+Der Zugriff auf Mikrofon und Spracherkennung wird vorher vom System abgefragt.
+</p>
+
+<h2>5b. Wegzeiten (Karten)</h2>
+<p>
+Trägst du bei einem Termin einen Ort ein und aktivierst die Wegzeit, fragt die
+App über die <strong>Kartendienste von Apple</strong> die Fahrtdauer zwischen
+zwei Adressen ab. Dabei werden die betreffenden <strong>Ortsangaben an Apple
+übermittelt</strong> (Apple Inc., Datenschutz:
+<a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">apple.com/legal/privacy</a>).
+An mich werden diese Angaben nicht übertragen; das Ergebnis wird nur lokal auf
+deinem Gerät zwischengespeichert. Ohne Ortsangabe findet keine Abfrage statt.
 </p>
 
 <h2>6. Keine Weitergabe, kein Tracking</h2>
